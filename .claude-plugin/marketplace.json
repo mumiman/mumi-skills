@@ -35,7 +35,7 @@
     {
       "name": "ux-ui-partner",
       "source": "./plugins/ux-ui-partner",
-      "description": "Senior UX/UI design partner for evaluating digital products or ideating new features through a user-centered lens. Use whenever the user mentions UX, UI, usability, user flow, wireframe, prototype, persona, journey map, information architecture, navigation, accessibility, or the `/ux` command. Also trigger on asks to improve, critique, review, audit, or redesign any screen, app, feature, interaction, or component — or to design a new screen/feature to be user-friendly. Crucially, trigger on implicit UX asks in user-language without UX vocabulary — users abandoning a form, low CTA clicks, confusing or clunky flows, long forms, drop-off, friction, conversion problems, or \"how do I make this easier to use.\" Trigger on small UI decisions too (button color, spacing, microcopy); the skill stays brief when warranted. Do NOT trigger on non-UI uses of \"design\" like database schemas, system architecture, algorithms, logos or brand identity, or on technical writing like user manuals."
+      "description": "Senior UX/UI partner whose goal is user-friendly, easy-to-use screens in plain words. Use whenever the user mentions UX, UI, usability, user-friendly, ease of use, confusing wording, user flow, prototype, design critique/review, or the `/ux` command, or asks to improve, critique, or redesign a screen, app, form, or feature from a user's view. Also for confusing flows, form abandonment, and small UI or label decisions. Not for database architecture, algorithms, logos, or non-UI design."
     },
     {
       "name": "web-app-tutorial-creator",
