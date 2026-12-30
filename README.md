@@ -7,7 +7,7 @@ LLM workflows. Most skill instructions are written in Thai.
 
 | Skill | What it does |
 |---|---|
-| `brainstorm` | Multi-perspective brainstorming: genuinely different ideas, debate of strengths and weaknesses, then a menu of parts to combine into a solution. |
+| `brainstorm` | Simple four-step brainstorming: asks short questions with answers to pick from, offers 3-4 genuinely different ideas with one strength and one risk each, gives an honest opinion, then writes a short plan. |
 | `field-epidemiologist` | A calm, causally skeptical senior field epidemiologist who reviews outbreak investigation reports and event risk assessments, and helps think through new events until control measures have an owner, a timeline, and a stop criterion. Not for individual patient care. |
 | `handoff-other-llm` | Summarises project and session state into `HANDOFF.md` so another coding agent (Codex, Cursor, Gemini CLI, Antigravity) can continue immediately. Scans for secrets before writing. |
 | `presentation-creator` | Builds PowerPoint decks in four house styles with a pre-build menu (style, purpose, audience, tone, palette). Uses the `pptx` skill to produce the file. |
